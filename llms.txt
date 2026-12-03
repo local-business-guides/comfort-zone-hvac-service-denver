@@ -12,9 +12,9 @@
 - HVAC contractor
 
 ## Guides
-- [HVAC contractor denver: what to ask before hiring](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/hvac-contractor-denver/): Need an HVAC contractor denver homeowners can call for AC concerns? Get guidance and local service in Denver. Call Comfort Zone HVAC Service today.
-- [Denver HVAC Company: a homeowner’s hiring guide](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/denver-hvac-company/): A Denver HVAC Company can help you plan an AC service call in Denver. Use this checklist, then call Comfort Zone HVAC Service to discuss next steps.
 - [HVAC contractor near me in Denver](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/hvac-contractor-near-me/): Need an hvac contractor near me? Get help planning AC repair with Comfort Zone HVAC Service in Denver. Call today to discuss your service needs.
+- [Denver HVAC Company: a homeowner’s hiring guide](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/denver-hvac-company/): A Denver HVAC Company can help you plan an AC service call in Denver. Use this checklist, then call Comfort Zone HVAC Service to discuss next steps.
+- [HVAC contractor denver: what to ask before hiring](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/hvac-contractor-denver/): Need an HVAC contractor denver homeowners can call for AC concerns? Get guidance and local service in Denver. Call Comfort Zone HVAC Service today.
 - [Best HVAC contractor near me in Denver](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/best-hvac-contractor-near-me/): Searching for the best hvac contractor near me? Get AC repair help from Comfort Zone HVAC Service in Denver. Call today to talk through your needs.
 - [Certified HVAC Contractor Denver Homeowners Can Call](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/certified-hvac-contractor-denver/): Find a certified HVAC contractor in Denver for AC repair and clear next steps. Talk with Comfort Zone HVAC Service today to discuss your system.
 - [Commercial HVAC Contractor Near Me in Denver](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/commercial-hvac-contractor-near-me/): Looking for a commercial HVAC contractor near me in Denver? Discuss your AC issue and service fit with Comfort Zone HVAC Service. Call today.
@@ -23,6 +23,9 @@
 - [Choosing an HVAC company in Denver](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/hvac-company-in-denver/): Need an hvac company in denver for AC trouble? Get tailored repair service in Denver from Comfort Zone HVAC Service. Call today to discuss your needs.
 - [How to choose the best HVAC company](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/best-hvac-company/): Compare the best hvac company options for AC repair in Denver with clear questions and emergency service details. Call Comfort Zone HVAC Service today.
 
+## Newsroom
+- [Denver Residents Have a New Resource for Finding Local HVAC Service](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/news/2026-12-03-denver-residents-have-a-new-resource-for-finding/): Comfort Zone HVAC Service has published a guide to help Denver-area residents searching for a local HVAC contractor. (2026-12-03)
+
 ## Pages
 - [Denver HVAC Company in Colorado](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/): Get dependable AC repair and HVAC service from a local Denver team, with same-day and emergency help available. Call +1720-780-1140.
 - [About Comfort Zone HVAC Service](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/about/): About Comfort Zone HVAC Service, Denver.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/news/rss.xml)
 - [Main resource site](https://comfort-zone-hvac-service-denver.localwebsites.chatgpt.site)
