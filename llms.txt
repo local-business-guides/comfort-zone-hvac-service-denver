@@ -23,9 +23,6 @@
 - [Choosing an HVAC company in Denver](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/hvac-company-in-denver/): Need an hvac company in denver for AC trouble? Get tailored repair service in Denver from Comfort Zone HVAC Service. Call today to discuss your needs.
 - [How to choose the best HVAC company](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/best-hvac-company/): Compare the best hvac company options for AC repair in Denver with clear questions and emergency service details. Call Comfort Zone HVAC Service today.
 
-## Newsroom
-- [Denver Residents Have a New Resource for Finding Local HVAC Service](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/news/2026-12-03-denver-residents-have-a-new-resource-for-finding/): Comfort Zone HVAC Service has published a guide to help Denver-area residents searching for a local HVAC contractor. (2026-12-03)
-
 ## Pages
 - [Denver HVAC Company in Colorado](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/): Get dependable AC repair and HVAC service from a local Denver team, with same-day and emergency help available. Call +1720-780-1140.
 - [About Comfort Zone HVAC Service](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/about/): About Comfort Zone HVAC Service, Denver.
@@ -33,5 +30,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/sitemap.xml)
-- [News RSS feed](https://local-business-guides.github.io/comfort-zone-hvac-service-denver/news/rss.xml)
 - [Main resource site](https://comfort-zone-hvac-service-denver.localwebsites.chatgpt.site)
